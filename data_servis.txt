@@ -1,0 +1,11 @@
+1|Rudi Ahmad Suryadi|082221234321|AD 2390 BM|Toyota Kijang Innova G 2.0|Mesin susah dinyalakan saat pagi hari|Coil mati|01/06/2026|03/06/2026|Selesai|2.13e+06|
+2|Mikael Bintang|081317100911|B 1353 KOV|Kia Picanto 2013 AT|AC tidak dingin|Filter udara kotor dan freon kurang|01/06/2026|01/06/2026|Selesai|1.2e+06|
+3|Theo Widodo|082121234564|AB 4444 NG|Mitsubishi Pajero Dakar 2021 AT |Kaki-kaki bunyi|Shockbreaker dan racksteer aus|02/06/2026|02/06/2026|Selesai|3.55e+06|
+4|Raffi Kuswandi|081256744321|B 2312 TVK|Daihatsu Sigra R AT 2023|Transmisi jedug|Flushing transmisi dan ganti oli matic|02/06/2026|02/06/2026|Diambil|2.14e+06|
+5|John Lennon|082245671234|L 3 NON|Mercedes-Benz CLA200 2018 AT|Ada Warning ECU di Speedometer|Modul ABS error|03/06/2026|04/06/2026|Selesai|8.9e+06|
+6|Silvia Cahyani|081245322345|AB 1875 TR|yaris|Bunyi mesin kasar|Oli mesin habis & turun mesin|03/06/2026|-|Proses|0|
+7|Rico Silaban|082345321212|BE 2312 VD|Toyota Avanza G AT 2025|Kaki-kaki depan bunyi|Balljoint kanan aus|04/06/2026|05/06/2026|Diambil|2e+07|
+8|Mikael Bintang|081317100911|B 177 ANG|Mercedes-Benz E300 AMG AT 2015|Semua warning sensor nyala|Ganti ECU|04/06/2026|-|Antri|0|
+9|Jeremy Kurniawan|082123214342|AB 3221 TE|Hyundai Palisade Signature 2024|Ban depan tipis|Ganti ban|05/06/2026|-|Antri|0|
+10|Abi Sutejo|084421334211|AD 2345 HF|Nissan Serena HWS C27|Transmisi tidak bisa pindah ke D|CVT jebol|05/06/2026|-|Antri|0|
+11|WB|666666666|B 11 WB|Esemka|Mobil hilang|Ga ada duit|10/07/2026|-|Antri|0|
